@@ -1,11 +1,11 @@
 [
   {
-    "version": "tests-hegota-devnet@v0.1.0",
-    "date": "2026-12-11T20:00:23Z"
+    "version": "nightly",
+    "date": "2026-12-12T11:05:44-06:00"
   },
   {
-    "version": "nightly",
-    "date": "2026-12-11T11:01:54+01:00"
+    "version": "tests-hegota-devnet@v0.1.0",
+    "date": "2026-12-11T20:00:23Z"
   },
   {
     "version": "tests-hegota-devnet@v0.0.0",
