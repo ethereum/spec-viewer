@@ -50,7 +50,8 @@ const CONSENSUS = {
     'ELECTRA',
     'FULU',
     'GLOAS',
-    'HEZE'
+    'HEZE',
+    'IZAR'
   ],
 
   forkNames: {
@@ -62,7 +63,8 @@ const CONSENSUS = {
     'ELECTRA': 'electra',
     'FULU': 'fulu',
     'GLOAS': 'gloas',
-    'HEZE': 'heze'
+    'HEZE': 'heze',
+    'IZAR': 'izar'
   },
 
   forkColors: {
@@ -74,20 +76,16 @@ const CONSENSUS = {
     'ELECTRA': '#ffc107',
     'FULU': '#17a2b8',
     'GLOAS': '#fd7e14',
-    'HEZE': '#20c997'
+    'HEZE': '#20c997',
+    'IZAR': '#dc3545'
   },
 
+  // Badge labels default to the fork's first letter; only exceptions go here
   forkLabels: {
-    'PHASE0': '0',
-    'ALTAIR': 'A',
-    'BELLATRIX': 'B',
-    'CAPELLA': 'C',
-    'DENEB': 'D',
-    'ELECTRA': 'E',
-    'FULU': 'F',
-    'GLOAS': 'G',
-    'HEZE': 'H'
-  }
+    'PHASE0': '0'
+  },
+
+  defaultForkLabel: fork => fork.charAt(0)
 };
 
 const EXECUTION = {
@@ -192,7 +190,10 @@ const EXECUTION = {
     'BPO3': 'B3',
     'BPO4': 'B4',
     'BPO5': 'B5'
-  }
+  },
+
+  // Many execution forks share a first letter, so fall back to three
+  defaultForkLabel: fork => fork.slice(0, 3)
 };
 
 export const REPOS = {

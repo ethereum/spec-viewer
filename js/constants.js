@@ -53,13 +53,13 @@ export function getForkColor(fork) {
 /**
  * Get fork short label for badges
  *
- * Falls back to the first three characters, which keeps badges distinguishable
- * for repos with many similarly-named forks.
+ * Uses the repo's explicit label if it has one, otherwise its default rule
+ * (first letter for consensus, first three characters for execution).
  */
 export function getForkShortLabel(fork) {
   const repo = getActiveRepo();
   if (repo.forkLabels[fork]) return repo.forkLabels[fork];
-  return fork.slice(0, 3).toUpperCase();
+  return repo.defaultForkLabel(fork).toUpperCase();
 }
 
 /**
